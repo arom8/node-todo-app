@@ -93,7 +93,7 @@ export function update(req, res) {
 
 // Delete a user with the specified userId in the request
 export function remove(req, res) {
-  User.findByIdAndRemove(req.params.userId)
+  User.findByIdAndDelete(req.params.userId)
     .then((user) => {
       if (!user) {
         return res.status(404).send({

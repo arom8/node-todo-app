@@ -44,9 +44,7 @@ app.use(express.static(__dirname + '/app/public'));
 import { connect } from 'mongoose';
 
 // Connecting to the database
-connect(dbUrl, {
-  useNewUrlParser: true,
-}).then(() => {
+connect(dbUrl).then(() => {
   console.log('Successfully connected to the database');
 }).catch((err) => {
   console.log('Could not connect to the database. Exiting now...', err);
